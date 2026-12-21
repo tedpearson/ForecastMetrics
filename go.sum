@@ -38,10 +38,10 @@ github.com/peterbourgon/diskv v2.0.1+incompatible h1:UBdAOUP5p4RWqPBg048CAvpKN+v
 github.com/peterbourgon/diskv v2.0.1+incompatible/go.mod h1:uqqh8zWWbv1HBMNONnaR/tNboyR3/BZd58JJSHlUSCU=
 github.com/pkg/diff v0.0.0-20210226163009-20ebb0f2a09e/go.mod h1:pJLUxLENpZxwdsKMEsNbx1VGcRFpLqf3715MtcvvzbA=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
-github.com/rickb777/expect v1.3.4 h1:b51hSqdTDdH8xY2y6DgHRNkxKtsAAKIQFNZ7Lf0PbOA=
-github.com/rickb777/expect v1.3.4/go.mod h1:YQhUXHEeFrxMrH/NNwISBCgt+A82EC4Xvx3E5/2q+DE=
-github.com/rickb777/period v1.4.0 h1:vnlupBUssIuZzoV3Soyrsvvmn7GYRtFiQZSYmdHoljE=
-github.com/rickb777/period v1.4.0/go.mod h1:+WgUFxgWtF2lDroBzDCbP/1UqzTZhcH+r+T0muxeKzU=
+github.com/rickb777/expect v1.5.1 h1:iVjZm2VQBu3l0v+4EoyoNJR92zeJuEKmV25oZ++VHKk=
+github.com/rickb777/expect v1.5.1/go.mod h1:YQhUXHEeFrxMrH/NNwISBCgt+A82EC4Xvx3E5/2q+DE=
+github.com/rickb777/period v1.5.0 h1:QnRFJA6qoLXJYanAhFeWu2R/W7L2LarSMIxV2Rd/g6Q=
+github.com/rickb777/period v1.5.0/go.mod h1:9h8pfbsSL3LiV1tSPzpwG8vneP33Cu4aeimh3DQ621g=
 github.com/rickb777/plural/v2 v2.1.1 h1:PnnkkMn62hxJIfdBWaPKH3jUFJQliqqGEqHAYhnINVs=
 github.com/rickb777/plural/v2 v2.1.1/go.mod h1:VQ7T01f3Xi9EqnIE0vMBw3351Bj2xWVle4TOccdlB7I=
 github.com/rogpeppe/go-internal v1.9.0/go.mod h1:WtVeX8xhTBvf0smdhujwtBcq4Qrzq/fJaraNFVN+nFs=
